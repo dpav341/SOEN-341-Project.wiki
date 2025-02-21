@@ -34,7 +34,7 @@ Meeting minutes: 30 min
 Meeting summary:
 * Decided on a weather notificatinos as a 4th core feature
 * Review of sprint 2 deliverables
-* Client was briefed on the progress of the server and UI for the core features
+* Client was briefed on the progress of server  and UI for the core features
 
 
 
