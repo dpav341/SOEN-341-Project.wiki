@@ -24,7 +24,8 @@ Meeting minutes: 30 min
 
 Meeting summary:
 * Proposal of additional core feature
-* Client was briefed on the progress of the server and UI for the core features
+* Client was briefed on the progress of the server 
+* Client was updated UI for the direct messaging #2 and text channel #1 features
 * Task division for Sprint 2
 
 
