@@ -63,6 +63,7 @@ Meeting summary:
 * Provided updates on administrative tasks
 * Discussed progress on testing efforts
 
-
+# Resources
+* [Socket.IO cookbook]( https://concordiauniversity.on.worldcat.org/oclc/932248005)
 
 
