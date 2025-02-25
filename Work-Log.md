@@ -17,15 +17,15 @@ Meeting minutes: 30 min
 Meeting summary:
 * First meeting with client
 * Review of sprint 1 deliverables
-* Feedback on improving the structure of GitHub Repository
+* Received feedback on structuring the GitHub Repository
 
-### Client meeting: Sprint 2 planning (2025-02-07)
+### Client meeting: Sprint 2 planning (2025-02-07) 
 Meeting minutes: 30 min
 
 Meeting summary:
 * Proposal of additional core feature
-* Client was briefed on the progress of the server 
-* Client was updated UI for the direct messaging and text channel  features
+* Client was briefed on the progress of the server ([#19](https://github.com/dpav341/SOEN-341-Project/issues/19)) .
+* Client was updated on progress of UI for the direct messaging ([#17](https://github.com/dpav341/SOEN-341-Project/issues/17)) and text channel ([#10](https://github.com/dpav341/SOEN-341-Project/issues/10)) features
 * Task division for Sprint 2
 
 
@@ -33,9 +33,36 @@ Meeting summary:
 Meeting minutes: 30 min
 
 Meeting summary:
-* Decided on a weather notificatinos as a 4th core feature
+* Decided on a weather notificatinos as a 4th  feature
 * Review of sprint 2 deliverables
-* Client was briefed on the progress of server  and UI for the core features
+* Client was briefed on the progress of server ([#19](https://github.com/dpav341/SOEN-341-Project/issues/19)) and UI for the core features ([#10](https://github.com/dpav341/SOEN-341-Project/issues/10), [#17](https://github.com/dpav341/SOEN-341-Project/issues/17))
+
+
+###Team meeting: Sprint 2 planning (2025-02-15)
+Meeting minutes: 30 min
+
+Meeting summary:
+* Demonstrated UI for text channels([#10](https://github.com/dpav341/SOEN-341-Project/issues/10)) and direct messaging ([#17](https://github.com/dpav341/SOEN-341-Project/issues/17))
+* Assigned testing responsabilities
+* Task division for Sprint 3 ([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
+
+
+### Client meeting: Sprint 2 planning (2025-02-21)
+Meeting minutes: 30 min
+
+Meeting summary:
+* Reviewed sprint 2 objectives and tasks
+* Demonstrated the server implementation ([#19](https://github.com/dpav341/SOEN-341-Project/issues/19))
+* Demonstrated the UI for the login page
+
+
+### Team meeting: Sprint 2 finalization (2025-02-22)
+Meeting minutes: 30 min
+
+Meeting summary:
+* Provided updates on administrative tasks
+* Discussed progress on testing efforts
+
 
 
 
