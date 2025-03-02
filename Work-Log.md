@@ -38,7 +38,7 @@ Meeting summary:
 * Client was briefed on the progress of server ([#19](https://github.com/dpav341/SOEN-341-Project/issues/19)) and UI for the core features ([#10](https://github.com/dpav341/SOEN-341-Project/issues/10), [#17](https://github.com/dpav341/SOEN-341-Project/issues/17))
 
 
-###Team meeting: Sprint 2 planning (2025-02-15)
+### Team meeting: Sprint 2 planning (2025-02-15)
 Meeting minutes: 30 min
 
 Meeting summary:
@@ -62,8 +62,10 @@ Meeting summary:
 * Provided updates on administrative tasks
 * Discussed progress on testing efforts
 
-###Team meeting: Sprint 2 finalization (2024-02-26)
+### Team meeting: Sprint 2 finalization (2024-02-26)
 Meeting minutes: 1 hr
+
+Meeting summary:
 * Provided updates on administrative tasks
 * Discussed progress on authentification system and login page
 * Discussed progress on testing efforts
@@ -71,6 +73,7 @@ Meeting minutes: 1 hr
 ### Team meeting: Sprint 2 finalization (2025-02-28)
 Meeting minutes: 1 hr
 
+Meeting summary:
 * Discussed merging of branches for 2 of 3 core features 
 * Discussed progress on direct messaging feature
 * Assigned tasks for Sprint 3([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
