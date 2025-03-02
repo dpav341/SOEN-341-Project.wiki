@@ -44,7 +44,6 @@ Meeting minutes: 30 min
 Meeting summary:
 * Demonstrated UI for text channels([#10](https://github.com/dpav341/SOEN-341-Project/issues/10)) and direct messaging ([#17](https://github.com/dpav341/SOEN-341-Project/issues/17))
 * Assigned testing responsabilities
-* Task division for Sprint 3 ([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
 
 
 ### Client meeting: Sprint 2 planning (2025-02-21)
@@ -56,12 +55,25 @@ Meeting summary:
 * Demonstrated the UI for the login page
 
 
-### Team meeting: Sprint 2 finalization (2025-02-22)
-Meeting minutes: 30 min
+### Team meeting: Sprint 2 planning (2025-02-22)
+Meeting minutes: 1 hr
 
 Meeting summary:
 * Provided updates on administrative tasks
 * Discussed progress on testing efforts
+
+###Team meeting: Sprint 2 finalization (2024-02-26)
+Meeting minutes: 1 hr
+* Provided updates on administrative tasks
+* Discussed progress on authentification system and login page
+* Discussed progress on testing efforts
+
+### Team meeting: Sprint 2 finalization (2025-02-28)
+Meeting minutes: 1 hr
+
+* Discussed merging of branches for 2 of 3 core features 
+* Discussed progress on direct messaging feature
+* Assigned tasks for Sprint 3([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
 
 # Resources
 * [Socket.IO cookbook]( https://concordiauniversity.on.worldcat.org/oclc/932248005)
