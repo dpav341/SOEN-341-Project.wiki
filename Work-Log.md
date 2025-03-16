@@ -78,7 +78,6 @@ Meeting summary:
 * Discussed progress on direct messaging feature
 * Assigned tasks for Sprint 3([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
 
-# Resources
-* [Socket.IO cookbook]( https://concordiauniversity.on.worldcat.org/oclc/932248005)
+
 
 
