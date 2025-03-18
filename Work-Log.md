@@ -78,6 +78,40 @@ Meeting summary:
 * Discussed progress on direct messaging feature
 * Assigned tasks for Sprint 3([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
 
+### Team meeting: Meeting with client (2025-03-07)
+Meeting minutes: 1 hr
+
+Meeting summary:
+* Discussed progress on login page UI
+* Discussed progress on acceptance tests
+* Assigned tasks for Sprint 4([#15](https://github.com/dpav341/SOEN-341-Project/issues/15))
+* Determined snowfall notification as a 4th feature
+
+### Team meeting: Meeting with client (2025-03-14)
+Meeting minutes: 1 hr
+
+Meeting summary:
+* Discussed deployment of app on Horaku
+* Discussed progress on acceptance tests
+* Discussed implementation of snowfall notification feature
+
+### Team meeting: Meeting with client (2025-03-16)
+Meeting minutes: 1 hr
+
+Meeting summary:
+* Finalized merge for sprint 3
+* Refined code organization
+* Discussed implementation of additional feature
+
+
+
+
+
+
+
+
+
+
 
 
 
