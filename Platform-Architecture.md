@@ -1,3 +1,3 @@
 # Architecture Diagram:
 
-![Architecture](https://github.com/user-attachments/assets/113e570b-e662-4439-bc2f-a6158c8708d3)
+![BlockDiagram](https://github.com/user-attachments/assets/484895a4-6e61-4405-8d7f-974e93a192a4)
